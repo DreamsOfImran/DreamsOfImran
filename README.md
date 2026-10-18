@@ -9,7 +9,7 @@
 - 🔭 I’m currently working at [EzyInfra.Dev][ezyinfra-website]!
 - 🌱 I’m currently learning everything 🤣
 - 👯 I’m looking to collaborate with other intereseting projects
-- 🥅 2025 Goals: Contribute more to Open Source projects
+- 🥅 2026 Goals: Contribute more to Open Source projects
 - ⚡ Fun fact: I love to draw and play guitar
 
 ### Spotify Playing 🎧
