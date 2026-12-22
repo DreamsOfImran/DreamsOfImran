@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [master]
-    paths: [.github/workflows/kubectl-pods.yml, .github/scripts/kubectl_pods.py]
+    paths: [.github/workflows/kubectl-pods.yml]
 
 permissions:
   contents: write
@@ -15,11 +15,9 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - run: python3 .github/scripts/kubectl_pods.py --test
-      - run: python3 .github/scripts/kubectl_pods.py "${{ github.repository_owner }}" dist/kubectl-pods.svg
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: DreamsOfImran/kubectl-pods-card@v1
+        with:
+          output: dist/kubectl-pods.svg
       - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output-kubectl

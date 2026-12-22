@@ -14,27 +14,8 @@ concurrency:
 
 jobs:
   sign:
-    # issue text is untrusted: it is only read by the script from the event file, never put in a shell line
     if: startsWith(github.event.issue.title, 'guestbook')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - run: python3 .github/scripts/guestbook.py --test
-      - id: gb
-        run: python3 .github/scripts/guestbook.py
-      - name: Commit
-        env:
-          LOGIN: ${{ steps.gb.outputs.login }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add guestbook.json README.md
-          git commit -m "guestbook: add @$LOGIN"
-          # other workflows also commit to master: retry once on a race
-          git pull --rebase && git push || { sleep 10; git pull --rebase && git push; }
-      - name: Thank and close
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NUMBER: ${{ github.event.issue.number }}
-        run: |
-          gh issue close "$NUMBER" -R "$GITHUB_REPOSITORY" --comment "Thanks for signing my guestbook! 🎉 Your message is now on my profile: https://github.com/$GITHUB_REPOSITORY_OWNER"
+      - uses: DreamsOfImran/readme-guestbook@v1
