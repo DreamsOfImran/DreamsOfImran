@@ -82,6 +82,16 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <img src="https://streak-stats.demolab.com?user=DreamsOfImran&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DreamsOfImran/DreamsOfImran/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DreamsOfImran/DreamsOfImran/output/snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/DreamsOfImran/DreamsOfImran/output/snake-dark.svg" />
+  </picture>
+</p>
+
 ## 🏅 Holopin Badges
 
 [![An image of @dreamsofimran's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/dreamsofimran)](https://holopin.io/@dreamsofimran)
