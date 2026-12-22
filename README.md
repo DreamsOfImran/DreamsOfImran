@@ -140,6 +140,20 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <img src="https://readme-jokes.vercel.app/api?hideBorder&bgColor=%231a1b27&qColor=%2370a5fd&aColor=%2338bdae&textColor=%23a9b1d6" alt="Random dev joke" />
 </p>
 
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d_fe0f/512.gif" alt="✍️" width="28" height="28" /> Guestbook
+
+<p align="center">
+  <a href="https://github.com/DreamsOfImran/DreamsOfImran/issues/new?title=guestbook%3A%20sign&body=Hi%20Imran!%20%F0%9F%91%8B">
+    <img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Sign%20my%20guestbook-36BCF7?style=for-the-badge&logoColor=white" alt="Sign my guestbook" />
+  </a>
+  <br />
+  <sub>Opens a GitHub issue: replace the text with your message (up to 80 characters) and submit. It appears here in about a minute.</sub>
+</p>
+
+<!-- GUESTBOOK:START -->
+<p align="center"><i>No signatures yet. Be the first!</i></p>
+<!-- GUESTBOOK:END -->
+
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" alt="🤝" width="28" height="28" /> Connect With Me
 
 <p align="center">
