@@ -36,4 +36,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NUMBER: ${{ github.event.issue.number }}
-        run: gh issue close "$NUMBER" -R "$GITHUB_REPOSITORY" --comment "Thanks for signing my guestbook! 🎉 Your message is now on my profile: https://github.com/${{ github.repository_owner }}"
+        run: |
+          gh issue close "$NUMBER" -R "$GITHUB_REPOSITORY" --comment "Thanks for signing my guestbook! 🎉 Your message is now on my profile: https://github.com/$GITHUB_REPOSITORY_OWNER"
