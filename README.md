@@ -47,11 +47,28 @@ fun_fact: I love to draw and play guitar 🎨🎸
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,bash,git,github,go,rust,python,ruby&perline=10" alt="Skills" />
-    <br />
-    <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,vue,flutter,cs,html,css,mysql,vscode&perline=11" alt="Skills" />
-  </a>
+  <a href="https://kubernetes.io" title="Kubernetes"><img src="https://skillicons.dev/icons?i=kubernetes" width="48" alt="Kubernetes" title="Kubernetes" /></a>
+  <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" title="Docker" /></a>
+  <a href="https://www.linux.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" title="Linux" /></a>
+  <a href="https://www.gnu.org/software/bash/" title="Bash"><img src="https://skillicons.dev/icons?i=bash" width="48" alt="Bash" title="Bash" /></a>
+  <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" title="Git" /></a>
+  <a href="https://github.com" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" title="GitHub" /></a>
+  <a href="https://go.dev" title="Go"><img src="https://skillicons.dev/icons?i=go" width="48" alt="Go" title="Go" /></a>
+  <a href="https://www.rust-lang.org" title="Rust"><img src="https://skillicons.dev/icons?i=rust" width="48" alt="Rust" title="Rust" /></a>
+  <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" title="Python" /></a>
+  <a href="https://www.ruby-lang.org" title="Ruby"><img src="https://skillicons.dev/icons?i=ruby" width="48" alt="Ruby" title="Ruby" /></a>
+  <br />
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" title="TypeScript" /></a>
+  <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" title="Node.js" /></a>
+  <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" title="React" /></a>
+  <a href="https://vuejs.org" title="Vue.js"><img src="https://skillicons.dev/icons?i=vue" width="48" alt="Vue.js" title="Vue.js" /></a>
+  <a href="https://flutter.dev" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter" width="48" alt="Flutter" title="Flutter" /></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs" width="48" alt="C#" title="C#" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" title="HTML5" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" title="CSS3" /></a>
+  <a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" title="MySQL" /></a>
+  <a href="https://code.visualstudio.com" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code" title="VS Code" /></a>
 </p>
 
 ## 📊 GitHub Stats
