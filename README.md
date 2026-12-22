@@ -18,7 +18,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="28" height="28" /> About Me
 
 <img align="right" width="380" src="assets/MyProfile.gif" alt="Coding" />
 
@@ -35,7 +35,7 @@ fun_fact: I love to draw and play guitar 🎨🎸
 
 <br clear="right" />
 
-## 🌍 Open Source Contributions
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30f/512.gif" alt="🌏" width="28" height="28" /> Open Source Contributions
 
 <p>
   <a href="https://github.com/kubernetes-sigs/kind"><img src="https://img.shields.io/badge/kubernetes--sigs-kind-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
@@ -44,7 +44,7 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <a href="https://github.com/argoproj/argo-rollouts"><img src="https://img.shields.io/badge/argoproj-argo--rollouts-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" /></a>
 </p>
 
-## 🛠️ Languages & Tools
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" alt="🛠️" width="28" height="28" /> Languages & Tools
 
 <p align="center">
   <a href="https://kubernetes.io" title="Kubernetes"><img src="https://skillicons.dev/icons?i=kubernetes" width="48" alt="Kubernetes" title="Kubernetes" /></a>
@@ -71,7 +71,7 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <a href="https://code.visualstudio.com" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code" title="VS Code" /></a>
 </p>
 
-## 📊 GitHub Stats
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" alt="📊" width="28" height="28" /> GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=DreamsOfImran&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
@@ -82,7 +82,17 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <img src="https://streak-stats.demolab.com?user=DreamsOfImran&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-## 🐍 Contribution Snake
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" alt="✨" width="28" height="28" /> 3D Contribution Calendar
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DreamsOfImran/DreamsOfImran/output-3d/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DreamsOfImran/DreamsOfImran/output-3d/profile-season-animate.svg" />
+    <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/DreamsOfImran/DreamsOfImran/output-3d/profile-night-rainbow.svg" />
+  </picture>
+</p>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" alt="🐍" width="28" height="28" /> Contribution Snake
 
 <p align="center">
   <picture>
@@ -92,11 +102,11 @@ fun_fact: I love to draw and play guitar 🎨🎸
   </picture>
 </p>
 
-## 🏅 Holopin Badges
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f947/512.gif" alt="🥇" width="28" height="28" /> Holopin Badges
 
 [![An image of @dreamsofimran's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/dreamsofimran)](https://holopin.io/@dreamsofimran)
 
-## 📕 Latest Blog Posts
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" alt="📚" width="28" height="28" /> Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Passwordless Authentication for Web App using WebAuthn](https://medium.com/@DreamsOfImran/passwordless-authentication-for-web-app-using-webauthn-162165692636?source=rss-73fdbc66123c------2)
@@ -104,7 +114,7 @@ fun_fact: I love to draw and play guitar 🎨🎸
 <!-- BLOG-POST-LIST:END -->
 
 <details>
-  <summary><b>⚡ Recent GitHub Activity</b></summary>
+  <summary><b><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" alt="⚡" width="20" height="20" /> Recent GitHub Activity</b></summary>
 
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#57](https://github.com/DreamsOfImran/dreamsofimran.in/pull/57) in [DreamsOfImran/dreamsofimran.in](https://github.com/DreamsOfImran/dreamsofimran.in)
@@ -116,7 +126,7 @@ fun_fact: I love to draw and play guitar 🎨🎸
 
 </details>
 
-## 🤝 Connect With Me
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" alt="🤝" width="28" height="28" /> Connect With Me
 
 <p align="center">
   <a href="https://dreamsofimran.in"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
