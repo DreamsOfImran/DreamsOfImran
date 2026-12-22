@@ -126,6 +126,12 @@ fun_fact: I love to draw and play guitar 🎨🎸
 
 </details>
 
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f602/512.gif" alt="😂" width="28" height="28" /> Dev Joke of the Moment
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?hideBorder&bgColor=%231a1b27&qColor=%2370a5fd&aColor=%2338bdae&textColor=%23a9b1d6" alt="Random dev joke" />
+</p>
+
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" alt="🤝" width="28" height="28" /> Connect With Me
 
 <p align="center">
