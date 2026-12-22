@@ -44,6 +44,14 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <a href="https://github.com/argoproj/argo-rollouts"><img src="https://img.shields.io/badge/argoproj-argo--rollouts-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" /></a>
 </p>
 
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28" height="28" /> Live Open Source Workloads
+
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+author%3ADreamsOfImran+is%3Apublic+-user%3ADreamsOfImran&type=pullrequests&s=created&o=desc">
+    <img src="https://raw.githubusercontent.com/DreamsOfImran/DreamsOfImran/output-kubectl/kubectl-pods.svg" alt="kubectl get pods: my recent open source pull requests" />
+  </a>
+</p>
+
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" alt="🛠️" width="28" height="28" /> Languages & Tools
 
 <p align="center">

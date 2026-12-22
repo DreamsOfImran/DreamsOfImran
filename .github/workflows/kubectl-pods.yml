@@ -1,0 +1,28 @@
+name: Generate kubectl pods card
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [.github/workflows/kubectl-pods.yml, .github/scripts/kubectl_pods.py]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 .github/scripts/kubectl_pods.py --test
+      - run: python3 .github/scripts/kubectl_pods.py "${{ github.repository_owner }}" dist/kubectl-pods.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output-kubectl
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
