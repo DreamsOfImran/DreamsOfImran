@@ -41,6 +41,8 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <a href="https://github.com/kubernetes-sigs/kind"><img src="https://img.shields.io/badge/kubernetes--sigs-kind-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
   <a href="https://github.com/derailed/k9s"><img src="https://img.shields.io/badge/derailed-k9s-00ADD8?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
   <a href="https://github.com/OpenWhispr/openwhispr"><img src="https://img.shields.io/badge/OpenWhispr-openwhispr-7C3AED?style=for-the-badge&logo=electron&logoColor=white" /></a>
+  <a href="https://github.com/meshery/meshery"><img src="https://img.shields.io/badge/meshery-meshery-00B39F?style=for-the-badge&logo=meshery&logoColor=white" /></a>
+  <a href="https://github.com/tofuutils/tenv"><img src="https://img.shields.io/badge/tofuutils-tenv-844FBA?style=for-the-badge&logo=opentofu&logoColor=white" /></a>
 </p>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28" height="28" /> Live Open Source Workloads
