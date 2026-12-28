@@ -1,0 +1,27 @@
+name: Update Open Source Contributions
+
+on:
+  schedule:
+    - cron: "45 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [.github/workflows/oss-contrib.yml, .github/scripts/oss_badges.py]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 .github/scripts/oss_badges.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update Open Source Contributions"
+          git pull --rebase && git push

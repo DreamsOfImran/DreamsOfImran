@@ -37,13 +37,15 @@ fun_fact: I love to draw and play guitar 🎨🎸
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30f/512.gif" alt="🌏" width="28" height="28" /> Open Source Contributions
 
+<!-- OSS-CONTRIB:START -->
 <p>
-  <a href="https://github.com/kubernetes-sigs/kind"><img src="https://img.shields.io/badge/kubernetes--sigs-kind-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
-  <a href="https://github.com/derailed/k9s"><img src="https://img.shields.io/badge/derailed-k9s-00ADD8?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
-  <a href="https://github.com/OpenWhispr/openwhispr"><img src="https://img.shields.io/badge/OpenWhispr-openwhispr-7C3AED?style=for-the-badge&logo=electron&logoColor=white" /></a>
-  <a href="https://github.com/meshery/meshery"><img src="https://img.shields.io/badge/meshery-meshery-00B39F?style=for-the-badge&logo=meshery&logoColor=white" /></a>
-  <a href="https://github.com/tofuutils/tenv"><img src="https://img.shields.io/badge/tofuutils-tenv-844FBA?style=for-the-badge&logo=opentofu&logoColor=white" /></a>
+  <a href="https://github.com/kubernetes-sigs/kind"><img src="https://img.shields.io/badge/kubernetes--sigs-kind-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="kubernetes-sigs/kind" title="kubernetes-sigs/kind" /></a>
+  <a href="https://github.com/derailed/k9s"><img src="https://img.shields.io/badge/derailed-k9s-00ADD8?style=for-the-badge&logo=kubernetes&logoColor=white" alt="derailed/k9s" title="derailed/k9s" /></a>
+  <a href="https://github.com/OpenWhispr/openwhispr"><img src="https://img.shields.io/badge/OpenWhispr-openwhispr-7C3AED?style=for-the-badge&logo=electron&logoColor=white" alt="OpenWhispr/openwhispr" title="OpenWhispr/openwhispr" /></a>
+  <a href="https://github.com/tofuutils/tenv"><img src="https://img.shields.io/badge/tofuutils-tenv-844FBA?style=for-the-badge&logo=opentofu&logoColor=white" alt="tofuutils/tenv" title="tofuutils/tenv" /></a>
+  <a href="https://github.com/meshery/meshery"><img src="https://img.shields.io/badge/meshery-meshery-00B39F?style=for-the-badge&logo=meshery&logoColor=white" alt="meshery/meshery" title="meshery/meshery" /></a>
 </p>
+<!-- OSS-CONTRIB:END -->
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28" height="28" /> Live Open Source Workloads
 
