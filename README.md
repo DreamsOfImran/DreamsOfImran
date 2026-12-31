@@ -44,6 +44,7 @@ fun_fact: I love to draw and play guitar 🎨🎸
   <a href="https://github.com/OpenWhispr/openwhispr"><img src="https://img.shields.io/badge/OpenWhispr-openwhispr-7C3AED?style=for-the-badge&logo=electron&logoColor=white" alt="OpenWhispr/openwhispr" title="OpenWhispr/openwhispr" /></a>
   <a href="https://github.com/tofuutils/tenv"><img src="https://img.shields.io/badge/tofuutils-tenv-844FBA?style=for-the-badge&logo=opentofu&logoColor=white" alt="tofuutils/tenv" title="tofuutils/tenv" /></a>
   <a href="https://github.com/meshery/meshery"><img src="https://img.shields.io/badge/meshery-meshery-00B39F?style=for-the-badge&logo=meshery&logoColor=white" alt="meshery/meshery" title="meshery/meshery" /></a>
+  <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><img src="https://img.shields.io/badge/JanDeDobbeleer-oh--my--posh-24292F?style=for-the-badge&logo=github&logoColor=white" alt="JanDeDobbeleer/oh-my-posh" title="JanDeDobbeleer/oh-my-posh" /></a>
 </p>
 <!-- OSS-CONTRIB:END -->
 
